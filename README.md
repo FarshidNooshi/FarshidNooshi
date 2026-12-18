@@ -31,7 +31,7 @@
 
 | Venue | Paper | Links |
 |:--|:--|:--|
-| **SIGSPATIAL '26** | **Hierarchically-Adaptive Global-Local Grouping for MARL in Urban Mobility Resource Rebalancing** (HAGAS)<br><sub>**F. Nooshi**, S. He</sub> | [code](https://github.com/FarshidNooshi/HAGAS-SIGSPATIAL2026) · [workshop](https://arxiv.org/abs/2507.20377) |
+| **SIGSPATIAL '26** | **Hierarchically-Adaptive Global-Local Grouping for MARL in Urban Mobility Resource Rebalancing** (HAGAS)<br><sub>**F. Nooshi**, S. He</sub> | [project](https://github.com/FarshidNooshi/HAGAS-SIGSPATIAL2026) · [workshop](https://arxiv.org/abs/2507.20377) |
 | **NeurIPS '26 W** | **DenMark: Robust Semantic Watermarking for Diffusion Language Models**<br><sub>T. Ma, W. Xuan, D.-D. Wu, **F. Nooshi**, T. Ishida, G. Niu, N. Yokoya, M. Sugiyama</sub> | [arXiv](https://arxiv.org/abs/2609.14257) · [code](https://github.com/TianhaoMa5/DenMark) |
 | **IVC '25** | **CLBSR:** Curriculum Learning-based Blind Image Super-Resolution with Geometrical Prior | [paper](https://doi.org/10.1016/j.imavis.2024.105364) |
 | **CVIU '24** | **DHBSR:** Deep Hybrid Representation-based Network for Blind Image Super-Resolution | [paper](https://doi.org/10.1016/j.cviu.2024.104034) |
