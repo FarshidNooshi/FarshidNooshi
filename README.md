@@ -20,7 +20,7 @@
 
 ### 📰 News
 
-| | |
+| When | What |
 |:--|:--|
 | **Oct 2026** | **DenMark** accepted at the **NeurIPS 2026** DiffuLM Workshop |
 | **Oct 2026** | Started M.Sc. in Complexity Science & Engineering, **UTokyo** |
