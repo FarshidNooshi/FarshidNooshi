@@ -41,11 +41,10 @@
 
 ### 🛠️ Toolbox
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow,linux,git,latex&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,linux,git,latex&theme=light" alt="Python · PyTorch · TensorFlow · Linux · Git · LaTeX" height="40">
+</picture>
 
 ### 🏆 Background
 
@@ -54,4 +53,4 @@
 - 📈 Top **0.1%** in Iran's national university entrance exam (2019)
 - 📝 Reviewer: **WWW 2026**, **ACM SIGSPATIAL 2026**
 
-<sub>📫 Open to research collaborations in reliable ML and RL · <b>nooshi at g.ecc.u-tokyo.ac.jp</b></sub>
+<sub>📫 Open to research collaborations in reliable ML and RL · <b>nooshi at g.ecc.u-tokyo.ac.jp</b><br>Last updated: Dec 2026</sub>
