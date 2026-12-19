@@ -42,8 +42,8 @@
 ### 🛠️ Toolbox
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,tensorflow,linux,git,latex&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,linux,git,latex&theme=light" alt="Python · PyTorch · TensorFlow · Linux · Git · LaTeX" height="40">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Clinux%2Cgit%2Clatex&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Ctensorflow%2Clinux%2Cgit%2Clatex&theme=light" alt="Python · PyTorch · TensorFlow · Linux · Git · LaTeX" height="40">
 </picture>
 
 ### 🏆 Background
